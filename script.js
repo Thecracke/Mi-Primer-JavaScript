@@ -1,15 +1,12 @@
-let nombre ="Fabricio";
-let edad = 23;
-let programador = true;
+let edad= prompt("Cuantos Años tienes?");
 
-console.log(nombre,typeof nombre);
-console.log(edad,typeof edad);
-console.log(programador,typeof programador);
+edad = Number(edad);
 
-let msg1= "Hola, soy " + nombre + ", tengo " + edad + " años y soy programador";
-
-console.log(msg1);
-
-let msg2 = `Hola, soy ${nombre}, tengo ${edad} años y soy programador`;
-
-console.log(msg2);
+if (edad < 13) {
+    alert("Eres un niño, no puedes votar");
+}else if (edad <= 17) {
+    alert("Eres un adolescente, no puedes votar");
+}
+else {
+    alert("Eres un adulto, puedes votar");
+}
